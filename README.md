@@ -22,6 +22,7 @@ A missing mark means we found no evidence, not that no AI was used.
 - [SoundCraft](https://github.com/storytold/soundcraft) - Clean-room DAW in pure Rust, modeled on Pro Tools. `Apache-2.0` 🛠️ 🔌
 - [Synkopa](https://github.com/miskibin/synkopa) - DAW with an FL Studio-style workflow, piano roll and vocal tuning. `AGPL-3.0` 🛠️ 🔌
 - [SoundDesk](https://github.com/fecabrera/daw) - Rust DAW with layered instruments, VST3 and CLAP hosting, and a headless CLI. Most features are experimental. `GPL-3.0` 🛠️
+- [Nota](https://github.com/nota-daw/nota) - Cross-platform DAW with arrangement, session and modular views, built-in devices and VST3 hosting. `AGPL-3.0` 🛠️ 🔌
 - [Torqwave](https://github.com/BobClawblaw/torqwave) - Audio editor and DAW with spectral repair, for macOS, Windows and Linux. `AGPL-3.0` 🛠️
 - [AI Music Studio](https://github.com/pierrecinema/ai-music-studio) - Windows studio for local song and stem generation, with mixer and piano roll. `GPL-3.0` 🛠️ 🔌
 - [AI DAW](https://github.com/heshengtao/ai-daw) - Local-first DAW designed for AI agents to write songs in. `Apache-2.0` 🔌
