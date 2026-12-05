@@ -14,12 +14,13 @@
 
 "AI-Era" mostly means *when*: projects that first appeared in 2025 or later. AI involvement is not required.
 
-**AI-written**, from public evidence only:
+**AI-written**. This list errs on the side of AI:
 
-- **All**: the author says the code is AI-generated or AI-implemented, with no qualification.
-- **Most**: the author says most of it is.
-- **Assisted**: some evidence of AI help, such as a statement, a tag or AI co-author commits.
-- **—**: we found no evidence. This does not mean no AI was used.
+- **All**: reported or tagged as entirely AI-built.
+- **Most**: the author says AI wrote most or much of it.
+- **Assisted**: the author describes it as AI-assisted.
+- **Presumed**: the author does not say how much. We assume AI wrote it. This is an assumption, not a verified fact; authors can correct it with a pull request.
+- **None**: the author says no AI was used.
 
 **Agent control**, a key factor for this list:
 
@@ -32,38 +33,38 @@
 
 | Project | Description | License | AI-written | Agent control |
 |---|---|---|---|---|
-| [SoundCraft](https://github.com/storytold/soundcraft) | Clean-room DAW in pure Rust, modeled on Pro Tools. | `Apache-2.0` | Assisted | MCP |
+| [SoundCraft](https://github.com/storytold/soundcraft) | Clean-room DAW in pure Rust, modeled on Pro Tools. | `Apache-2.0` | **All** | MCP |
 | [Synkopa](https://github.com/miskibin/synkopa) | DAW with an FL Studio-style workflow, piano roll and vocal tuning. | `AGPL-3.0` | Assisted | MCP |
 | [SoundDesk](https://github.com/fecabrera/daw) | Rust DAW with layered instruments, VST3 and CLAP hosting, and a headless CLI. Most features are experimental. | `GPL-3.0` | Most | CLI |
 | [Nota](https://github.com/nota-daw/nota) | Cross-platform DAW with arrangement, session and modular views, built-in devices and VST3 hosting. | `AGPL-3.0` | Most | MCP |
-| [Echoes Pro Studio](https://github.com/bramble-apps/echoes-pro-studio) | Rust DAW that opens and saves Logic Pro and GarageBand projects, for Linux, Windows and macOS. Alpha. | `GPL-3.0` | — | — |
+| [Echoes Pro Studio](https://github.com/bramble-apps/echoes-pro-studio) | Rust DAW that opens and saves Logic Pro and GarageBand projects, for Linux, Windows and macOS. Alpha. | `GPL-3.0` | Presumed | — |
 | [Torqwave](https://github.com/BobClawblaw/torqwave) | Audio editor and DAW with spectral repair, for macOS, Windows and Linux. | `AGPL-3.0` | **All** | — |
-| [AI Music Studio](https://github.com/pierrecinema/ai-music-studio) | Windows studio for local song and stem generation, with mixer and piano roll. | `GPL-3.0` | Assisted | MCP |
-| [AI DAW](https://github.com/heshengtao/ai-daw) | Local-first DAW designed for AI agents to write songs in. | `Apache-2.0` | — | MCP |
-| [OpenDaw](https://github.com/glenwrhodes/OpenDaw) | Windows DAW built on Tracktion Engine, with a Claude assistant. | `GPL-3.0` | Assisted | Assistant |
-| [Exbit](https://github.com/Exon833/Exbit) | C++ DAW for Linux and Windows with no third-party libraries. | `GPL-3.0` | Assisted | — |
-| [medit](https://github.com/metiutek/editormusic-ai) | Music editor and MCP server with built-in synths and effects. | `MIT` | Assisted | MCP |
-| [muser](https://github.com/claw-works/muser) | AI-friendly music creation tool. | `Apache-2.0` | — | MCP |
-| [Meridian](https://github.com/oziomaugochukwu78-ux/Meridian) | JUCE DAW that Claude can drive, with every step undoable. | `AGPL-3.0` | Assisted | MCP |
+| [AI Music Studio](https://github.com/pierrecinema/ai-music-studio) | Windows studio for local song and stem generation, with mixer and piano roll. | `GPL-3.0` | Presumed | MCP |
+| [AI DAW](https://github.com/heshengtao/ai-daw) | Local-first DAW designed for AI agents to write songs in. | `Apache-2.0` | Presumed | MCP |
+| [OpenDaw](https://github.com/glenwrhodes/OpenDaw) | Windows DAW built on Tracktion Engine, with a Claude assistant. | `GPL-3.0` | Presumed | Assistant |
+| [Exbit](https://github.com/Exon833/Exbit) | C++ DAW for Linux and Windows with no third-party libraries. | `GPL-3.0` | Most | — |
+| [medit](https://github.com/metiutek/editormusic-ai) | Music editor and MCP server with built-in synths and effects. | `MIT` | Presumed | MCP |
+| [muser](https://github.com/claw-works/muser) | AI-friendly music creation tool. | `Apache-2.0` | Presumed | MCP |
+| [Meridian](https://github.com/oziomaugochukwu78-ux/Meridian) | JUCE DAW that Claude can drive, with every step undoable. | `AGPL-3.0` | Presumed | MCP |
 
 ## Instruments and samplers
 
 | Project | Description | License | AI-written | Agent control |
 |---|---|---|---|---|
-| [INTERSECT](https://github.com/tucktuckg00se/INTERSECT) | Nondestructive, time-stretching sample slicer plugin. | `GPL-3.0` | Assisted | — |
+| [INTERSECT](https://github.com/tucktuckg00se/INTERSECT) | Nondestructive, time-stretching sample slicer plugin. | `GPL-3.0` | **All** | — |
 | [FMVibe](https://github.com/pcdlin/FMVibe) | Six-operator FM synth (CLAP, VST3). | `MIT` | **All** | — |
 
 ## Effects and suites
 
 | Project | Description | License | AI-written | Agent control |
 |---|---|---|---|---|
-| [VST_Craft](https://github.com/CraftedAudio/VST_Craft) | Rust VST3 and CLAP suites: mixing, mastering, vocal tuning, reverb and tape. Brand names and logos are reserved. | `MIT OR Apache-2.0` | Assisted | — |
+| [VST_Craft](https://github.com/CraftedAudio/VST_Craft) | Rust VST3 and CLAP suites: mixing, mastering, vocal tuning, reverb and tape. Brand names and logos are reserved. | `MIT OR Apache-2.0` | Presumed | — |
 
 ## AI-native plugins
 
 | Project | Description | License | AI-written | Agent control |
 |---|---|---|---|---|
-| [VibePlugin](https://github.com/k1ln/VibePlugin) | Effect and synth plugins whose DSP and interface Claude writes from your prompt, at runtime. | `AGPL-3.0` | Assisted | Assistant |
+| [VibePlugin](https://github.com/k1ln/VibePlugin) | Effect and synth plugins whose DSP and interface Claude writes from your prompt, at runtime. | `AGPL-3.0` | Presumed | Assistant |
 
 ## Agent and MCP integrations
 
@@ -71,9 +72,9 @@ Open-source bridges. Some control commercial DAWs.
 
 | Project | Description | License | AI-written | Agent control |
 |---|---|---|---|---|
-| [ableton-mcp](https://github.com/ahujasid/ableton-mcp) | Control Ableton Live from an LLM. | `MIT` | Assisted | MCP |
-| [Reaper-MCP](https://github.com/xDarkzx/Reaper-MCP) | Composition, mixing, mastering and audio QC tools for REAPER. | `Apache-2.0` | Assisted | MCP |
-| [reaper-mcp](https://github.com/bonfire-systems/reaper-mcp) | MCP server for mixing and mastering in REAPER. | `MIT` | Assisted | MCP |
+| [ableton-mcp](https://github.com/ahujasid/ableton-mcp) | Control Ableton Live from an LLM. | `MIT` | Presumed | MCP |
+| [Reaper-MCP](https://github.com/xDarkzx/Reaper-MCP) | Composition, mixing, mastering and audio QC tools for REAPER. | `Apache-2.0` | Presumed | MCP |
+| [reaper-mcp](https://github.com/bonfire-systems/reaper-mcp) | MCP server for mixing and mastering in REAPER. | `MIT` | Presumed | MCP |
 
 ## Contributing
 
