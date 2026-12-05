@@ -1,6 +1,6 @@
 # Contributing
 
-Open a pull request that adds one project per line.
+Open a pull request that adds one project per row.
 
 ## Entry rules
 
@@ -12,8 +12,10 @@ Open a pull request that adds one project per line.
 
 ## Format
 
-`- [Name](url) - One factual sentence. `License` marks`
+Add one table row:
 
-Add 🛠️ only with public evidence (author statement, project tag or AI co-author commits). Add 🔌 only if an agent can control the software.
+`| [Name](url) | One factual sentence. | `License` | AI-written | Agent control |`
+
+AI-written is `All`, `Most`, `Assisted` or `—`. Agent control is `MCP`, `CLI`, `Assistant` or `—`. Both are defined in the README legend and need public evidence. AI involvement is not required for inclusion.
 
 Inclusion is not an endorsement or a security review. Check a project before installing it.
