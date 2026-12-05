@@ -1,0 +1,25 @@
+name: Correct my entry
+description: Fix or remove a listed project
+title: "Correction: "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Include removal requests here too.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Link or evidence
+  - type: input
+    id: relation
+    attributes:
+      label: Are you an author of this project?

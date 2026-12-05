@@ -1,0 +1,38 @@
+name: Add a project
+description: Suggest audio software for the list
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please read the [entry rules](https://github.com/mba707/awesome-ai-era-audio/blob/main/CONTRIBUTING.md) first."
+  - type: input
+    id: url
+    attributes:
+      label: Repository URL
+      description: The original repository, not a fork.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One factual sentence about it
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: AI-written
+      options: [Not stated, All, Most, Assisted, None]
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent control
+      options: [None found, MCP, CLI, Assistant]
+    validations:
+      required: true
+  - type: input
+    id: relation
+    attributes:
+      label: Are you an author of this project?

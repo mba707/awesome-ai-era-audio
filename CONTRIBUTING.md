@@ -1,6 +1,6 @@
 # Contributing
 
-Open a pull request that adds one project per row.
+Open an issue with the "Add a project" or "Correct my entry" form, or a pull request that adds one project per row.
 
 ## Entry rules
 
@@ -16,6 +16,6 @@ Add one table row:
 
 `| [Name](url) | One factual sentence. | `License` | AI-written | Agent control |`
 
-AI-written is `All`, `Most`, `Assisted`, `Presumed` or `None` (author says no AI); use `Presumed` when the author does not say. Agent control is `MCP`, `CLI`, `Assistant` or `—` and needs public evidence. AI involvement is not required for inclusion: authors of hand-written projects can say so and we will correct the row.
+AI-written is `All`, `Most`, `Assisted`, `Not stated` or `None` (author says no AI); use `Not stated` when the author does not say. Agent control is `MCP`, `CLI`, `Assistant` or `—` and needs public evidence. AI involvement is not required for inclusion: authors of hand-written projects can say so and we will correct the row.
 
 Inclusion is not an endorsement or a security review. Check a project before installing it.
