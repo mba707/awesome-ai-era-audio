@@ -46,6 +46,23 @@
 | [medit](https://github.com/metiutek/editormusic-ai) | Music editor and MCP server with built-in synths and effects. | `MIT` | Not stated | MCP |
 | [muser](https://github.com/claw-works/muser) | AI-friendly music creation tool. | `Apache-2.0` | Not stated | MCP |
 | [Meridian](https://github.com/oziomaugochukwu78-ux/Meridian) | JUCE DAW that Claude can drive, with every step undoable. | `AGPL-3.0` | Not stated | MCP |
+| [Device](https://github.com/devicedaw/device) | Cross-platform DAW with a C++ engine, GPU-drawn interface and AU, VST3 and CLAP hosting. | `AGPL-3.0` | Not stated | MCP |
+| [Gridline](https://github.com/lolitemaultes/Gridline) | Grid-based music workstation with Lua scripting and OSC. | `GPL-3.0` | Not stated | MCP |
+| [transit](https://github.com/transit-audio/transit) | Rust DAW with VST3 and CLAP hosting, built-in sampler and synths. Began as a fork of SoundCraft. | `MIT OR Apache-2.0` | Not stated | MCP |
+| [Futureboard Studio](https://github.com/futureboard/futureboard-studio) | DAW with a native interface and Rust DSP. This is the Community Edition; a paid Professional Edition exists. | `MIT` | Not stated | — |
+| [ProWave](https://github.com/fabox-os/Pro-Wave) | Logic Pro-style DAW in Rust with piano roll, mixer and synth. | `GPL-3.0` | Not stated | — |
+| [Marbble](https://github.com/JackMechem/marbble) | DAW modeled on Logic Pro's workflow, in Rust and React. Alpha. | `MIT` | Most | — |
+| [LYNX SHARE](https://github.com/Ka1-S/LYNX-SHARE) | C++ DAW with an FL Studio-style workflow and .flp import. | `AGPL-3.0` | Assisted | — |
+| [Lemon Studio](https://github.com/ItsAlphaNeon/Lemon-Studio) | DAW designed to feel familiar from the start. | `GPL-3.0` | Not stated | — |
+| [Remiqora](https://github.com/inikolax/remiqora) | Local AI music studio: text-to-music, stem separation, AI arranger and multitrack DAW. | `MIT` | Not stated | — |
+| [vibez](https://github.com/alexanderwanyoike/vibez) | Rust DAW for electronic music. | `GPL-3.0` | Not stated | — |
+| [Suhina](https://github.com/suhina-daw/suhina-daw) | Clip-launching DAW in Rust with sandboxed plugin hosting. | `GPL-3.0` | Not stated | MCP |
+| [Phazite](https://github.com/august-byrne/Phazite) | JUCE-based DAW drawing on popular DAW workflows. Build from source. | `AGPL-3.0` | Not stated | — |
+| [Lumen](https://github.com/Lightwell-Audio/lumen) | Focused Rust DAW for producers and musicians. Build from source. | `GPL-3.0` | Not stated | — |
+| [Cantus](https://github.com/luis314159/cantus-daw) | Rust DAW with stem separation and audio-to-MIDI. | `GPL-3.0 + MPL-2.0` | Not stated | MCP |
+| [Pulse](https://github.com/davidfdzmorilla/pulse) | Rust DAW with local audio-to-MIDI, stems and mixing tools. | `GPL-3.0` | Not stated | — |
+| [AudioStrada](https://github.com/audiostrada/audiostrada) | Audio workstation with mixing console and guitar amp. Source is free; official builds need a paid license to avoid dropouts. | `GPL-3.0` | Not stated | MCP |
+| [Atomik Rack](https://github.com/atomikfactory/atomik-rack) | Modular DAW written in Rust. | `GPL-3.0` | Not stated | — |
 
 ## Instruments and samplers
 
